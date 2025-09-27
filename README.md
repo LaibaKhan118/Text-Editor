@@ -68,6 +68,15 @@ Makefile         # Optional make support
 * ANSI escape sequences for terminal output
 * Implementing features like tab expansion, search, and syntax highlighting from scratch
 
+## Images
+### New Text File
+<img width="1354" height="705" alt="image" src="https://github.com/user-attachments/assets/ae66cc87-aa15-443b-9023-583a70102949" />
+<img width="1354" height="697" alt="image (1)" src="https://github.com/user-attachments/assets/eab43a77-e08e-4709-a751-3757d30ebe6f" />
+
+### C Code File
+<img width="1353" height="708" alt="image (2)" src="https://github.com/user-attachments/assets/8c3eaa7c-3b67-4671-b403-f4f2302bce8c" />
+
+
 ## 🔗 Credits
 
 * Based on [Kilo by Salvatore Sanfilippo (Antirez)](https://github.com/antirez/kilo)
